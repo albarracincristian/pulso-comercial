@@ -1,0 +1,17 @@
+node_modules/
+coverage/
+.env*
+*.log
+*.xlsx
+*.xlsb
+*.xls
+*.csv
+*.db
+*.sqlite*
+*.bak
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

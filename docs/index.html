@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explorá ventas, clientes y objetivos de una distribuidora ficticia con Pulso Comercial.">
+  <title>Pulso Comercial · Analítica de distribución</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23076360'/%3E%3Cpath d='M5 21L12 12L18 17L27 7' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#5de1bc"/><path d="M6 22 13 12 19 17 26 8" fill="none" stroke="#0d303b" stroke-width="3" stroke-linecap="round"/></svg>Pulso <span>Comercial</span></div>
+  <nav aria-label="Secciones"><button data-view="summary" aria-pressed="true">Resumen</button><button data-view="history">Históricos</button><button data-view="team">Objetivos</button></nav>
+  <a href="https://github.com/albarracincristian/pulso-comercial">Ver código ↗</a>
+</div></header>
+<main class="wrap">
+  <div class="title"><div><div class="eyebrow">Distribución de bebidas · Datos sintéticos</div><h1 id="heading">Desempeño comercial</h1></div>
+    <button id="export">Descargar CSV ↓</button></div>
+  <form id="filters" aria-label="Filtros comerciales"></form>
+  <div id="report" aria-live="polite"></div>
+  <noscript>Activá JavaScript para calcular los indicadores en este navegador.</noscript>
+  <footer>Proyecto de Cristian B. Albarracin · Simulación con corte fijo al 18/11/2026 · Importes nominales en pesos argentinos.</footer>
+</main>
+</body></html>

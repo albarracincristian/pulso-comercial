@@ -1,0 +1,13 @@
+{
+  "name": "pulso-comercial",
+  "version": "1.0.0",
+  "description": "Analítica de ventas y distribución con datos sintéticos",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "preview": "node scripts/preview.js"
+  }
+}

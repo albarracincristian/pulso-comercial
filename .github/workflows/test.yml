@@ -1,0 +1,17 @@
+name: Pruebas
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check docs/app.js
+      - run: npm test
+      - run: npm run preview
+      - run: git diff --exit-code -- assets/resumen.svg
